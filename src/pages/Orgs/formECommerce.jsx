@@ -123,6 +123,22 @@ const FormECommerce = ({ isWebstoreNameAvailable, clientId }) => {
         </div>
       </div>
 
+      {/* Ricardo, 2026-12-16: a Lista PIX mostra e exige estes campos só com a
+          chave ligada. Desligado: CPF não aparece e o e-mail é opcional (no
+          cartão o e-mail segue obrigatório). */}
+      <div className="flex flex-col gap-2">
+        <span className="text-[11px] uppercase tracking-wide font-medium text-oi-text-muted">
+          Dados do comprador
+        </span>
+        <div className="flex flex-wrap gap-x-6 gap-y-3">
+          <ControlledSwitch name="eCommerce.requireEmail" label="E-mail obrigatório" />
+          <ControlledSwitch name="eCommerce.requireCpf" label="CPF obrigatório" />
+        </div>
+        <span className="text-[12px] text-oi-text-muted">
+          Desligado, o CPF não aparece na loja e o e-mail é opcional.
+        </span>
+      </div>
+
       <ControlledInput
         name="eCommerce.webstoreUrl"
         label="Nome da loja virtual"
