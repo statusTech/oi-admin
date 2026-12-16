@@ -19,7 +19,10 @@ function Clients() {
   let corporateName = '';
   let eCommerce;
   let onlyECommerce = false; 
-  let hasECommerce = false; 
+  let hasECommerce = false;
+  // "Mostrar função PDV" (Ricardo, 2026-12-15): libera no painel Cadastros > Operador PDV
+  // e Cadastros > Ingressos. Ausente = não mostra.
+  let showPDV = false;
 
   function fromJson(json) {
     this.uid = json['uid'];
@@ -42,6 +45,7 @@ function Clients() {
     this.eCommerce = json['eCommerce'];
     this.onlyECommerce = json['onlyECommerce'] ?? this.onlyECommerce;
     this.hasECommerce = json['hasECommerce'] ?? this.hasECommerce;
+    this.showPDV = Boolean(json['showPDV']);
     this.corporateName = json['corporateName'] ?? '';
     return this;
   }
@@ -67,9 +71,10 @@ function Clients() {
       eCommerce: this.eCommerce,
       onlyECommerce: this.onlyECommerce,
       hasECommerce: this.hasECommerce,
+      showPDV: this.showPDV,
       corporateName: this.corporateName
     };
   }
-  return { uid, CNPJ, cashless, createdAt, devices, expireAt, name, status, email, uidUser, uf, city, phone, taxes, eCommerce, onlyECommerce, hasECommerce, logoFixed, logoWebstore, logoWebstoreUrl, corporateName, fromJson, toJson };
+  return { uid, CNPJ, cashless, createdAt, devices, expireAt, name, status, email, uidUser, uf, city, phone, taxes, eCommerce, onlyECommerce, hasECommerce, showPDV, logoFixed, logoWebstore, logoWebstoreUrl, corporateName, fromJson, toJson };
 }
 export default Clients;

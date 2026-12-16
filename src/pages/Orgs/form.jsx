@@ -51,6 +51,7 @@ const clientDefault = {
   status: false,
   hasECommerce: false,
   onlyECommerce: false,
+  showPDV: false,
   expireAt: formatDateToMysqlDate(new Date()),
   email: '',
   uf: '',
@@ -447,6 +448,8 @@ const Organization = () => {
               }
             />
             <ControlledSwitch name="onlyECommerce" label="Somente loja virtual" disabled={!status} />
+            {/* Painel: libera Cadastros > Operador PDV e Cadastros > Ingressos. */}
+            <ControlledSwitch name="showPDV" label="Mostrar função PDV" />
           </div>
         </SectionCard>
 
