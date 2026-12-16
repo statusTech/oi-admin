@@ -82,7 +82,7 @@ const FilterSelect = ({ label, value, options, onChange }) => (
 );
 
 const productLabels = (c) =>
-  [c.onlyECommerce ? 'Só Lista PIX' : c.hasECommerce ? 'Lista PIX' : null, c.cashless ? 'Cashless' : null].filter(Boolean);
+  [c.onlyECommerce ? 'Só Lista PIX' : c.hasECommerce ? 'Lista PIX' : null].filter(Boolean);
 
 const Orgs = () => {
   const history = useHistory();

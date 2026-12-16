@@ -47,7 +47,6 @@ const clientDefault = {
   name: '',
   CNPJ: '',
   devices: 0,
-  cashless: false,
   status: false,
   hasECommerce: false,
   onlyECommerce: false,
@@ -428,7 +427,6 @@ const Organization = () => {
           </div>
 
           <div className="flex flex-wrap gap-x-6 gap-y-3 pt-2">
-            <ControlledSwitch name="cashless" label="Permitido uso de cashless" />
             <ControlledSwitch
               name="status"
               label="Status"

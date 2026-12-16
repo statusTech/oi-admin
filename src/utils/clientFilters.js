@@ -26,7 +26,6 @@ const SIMPLE = {
   noExpiry: { label: 'Sem vencimento', test: (c) => !c.expireAt },
   listaPix: { label: 'Com Lista PIX', test: (c) => Boolean(c.hasECommerce) },
   onlyListaPix: { label: 'Só Lista PIX', test: (c) => Boolean(c.onlyECommerce) },
-  cashless: { label: 'Com cashless', test: (c) => Boolean(c.cashless) },
   noAccess30: {
     label: 'Sem acesso há 30+ dias',
     test: (c, now) => {
