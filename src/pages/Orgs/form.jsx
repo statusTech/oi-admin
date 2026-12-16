@@ -39,6 +39,9 @@ const eCommerceDefault = {
   splitPercentage: 0,
   gatewayToken: '',
   webstoreUrl: '',
+  // Lista PIX: e-mail/CPF obrigatórios no checkout (ausente = opcional)
+  requireEmail: false,
+  requireCpf: false,
 };
 
 const taxesDefault = { debit: 0, credit: 0, pix: 0 };
